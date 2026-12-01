@@ -2176,10 +2176,10 @@ const productos = {
         "nombre": "copos",
         "imagen": "img/copos.webp",
         "tipo": "simple",
-        "mayor": 180,
+        "descripcion": "Copos de nieve Mdf 3 mm 4,5 cm unidad",
+        "medida_original": "4,5 cm",
         "unitario": 180,
-        "descripcion": "Juego de copos de nieve Mdf 3 mm 4,5 cm",
-        "medida_original": "4,5 cm"
+        "mayor": 180
     },
     "corarelicario": {
         "codigo": "Cora relicario",

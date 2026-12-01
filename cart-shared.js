@@ -860,6 +860,7 @@ const PRODUCT_CATEGORY_MAPPING = {
     "pokemon": ["grabados"],
     "onepiece": ["grabados"],
     "pirata": ["grabados"],
+    "copos": ["corazones"],
 };
 
 function clasificarProducto(id, p) {
