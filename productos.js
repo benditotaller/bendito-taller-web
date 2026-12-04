@@ -4769,7 +4769,7 @@ const productos = {
         "fecha_creacion": "2026-12-04",
         "descripcion": "Noel en capas con base",
         "medida_original": "37 x 19 cm (Base)",
-        "unitario": 3500,
-        "mayor": 4300
+        "unitario": 4300,
+        "mayor": 3500
     }
 };
