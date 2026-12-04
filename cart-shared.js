@@ -862,7 +862,7 @@ const PRODUCT_CATEGORY_MAPPING = {
     "pirata": ["grabados"],
     "copos": ["navidad"],
     "st23": ["stencil"],
-    "noel": ["corazones-alados"],
+    "noel": ["navidad"],
 };
 
 function clasificarProducto(id, p) {
