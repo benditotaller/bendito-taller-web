@@ -4749,5 +4749,27 @@ const productos = {
         "medida_original": "34 cm.",
         "unitario": 2700,
         "mayor": 2000
+    },
+    "st23": {
+        "codigo": "ST-23",
+        "nombre": "ST-23",
+        "imagen": "img/st23.webp",
+        "tipo": "simple",
+        "fecha_creacion": "2026-12-04",
+        "descripcion": "Stencil ladrillo",
+        "medida_original": "15 x13",
+        "unitario": 1500,
+        "mayor": 1500
+    },
+    "noel": {
+        "codigo": "Noel",
+        "nombre": "Noel",
+        "imagen": "img/noel.webp",
+        "tipo": "simple",
+        "fecha_creacion": "2026-12-04",
+        "descripcion": "Noel en capas con base",
+        "medida_original": "37 x 19 cm (Base)",
+        "unitario": 3500,
+        "mayor": 4300
     }
 };

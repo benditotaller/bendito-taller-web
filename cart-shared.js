@@ -861,6 +861,8 @@ const PRODUCT_CATEGORY_MAPPING = {
     "onepiece": ["grabados"],
     "pirata": ["grabados"],
     "copos": ["navidad"],
+    "st23": ["stencil"],
+    "noel": ["navidad"],
 };
 
 function clasificarProducto(id, p) {
