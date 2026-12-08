@@ -53,6 +53,8 @@ const codigosIntercambiablesNorm = new Set([
     
     
     
+    
+    
     "bc4", "co120cm", "co130cm", "co1020cm", "co1030cm", "co11",
     "co1220cm", "co1230cm", "co13", "co14", "co1520cm", "co1530cm",
     "co16", "co1720cm", "co1730cm", "co18", "co19", "co220cm",
@@ -71,6 +73,8 @@ const codigosIntercambiablesNorm = new Set([
     "ca8", "ca9trio", "setaplicacionesvintage", "ca22", "co43", "co4520cm",
     "co4530cm", "virgenlourdes", "cuadroflores1", "cuadroflor2", "virgen6", "co44",
     "hada1", "hada2", "hada3"
+
+
 
 
 
@@ -561,8 +565,8 @@ const PRODUCT_CATEGORY_MAPPING = {
     "gra18": ["grabados"],
 
     // 6. NAVIDAD
-    "setfigurasnav1": ["navidad"],
-    "setnavideno2": ["navidad"],
+    "setfigurasnav1": ["corazones"],
+"setnavideno2": ["navidad"],
     "setnavideno1": ["navidad"],
     "arbolnavideno": ["navidad"],
     "coronaosito": ["navidad"],
@@ -582,7 +586,7 @@ const PRODUCT_CATEGORY_MAPPING = {
 "coronacascanueces": ["navidad"],
     "coronareno": ["navidad"],
     "buzonnavidad": ["navidad"],
-    "teatro": ["navidad"],
+"teatro": ["navidad"],
     "casademunecas1": ["navidad"],
     "duodeangeles": ["navidad"],
     "munecodenieve": ["navidad"],
@@ -594,7 +598,7 @@ const PRODUCT_CATEGORY_MAPPING = {
     "pinohome": ["navidad"],
     "renos": ["navidad"],
     "estrellas": ["navidad"],
-    "copos": ["navidad"],
+"copos": ["navidad"],
     "renograbado": ["navidad"],
     "estrellasgrabadas": ["navidad"],
     "estrellasgrabadas9cm": ["navidad"],
@@ -708,7 +712,7 @@ const PRODUCT_CATEGORY_MAPPING = {
     "p1": ["deco"],
     "arbolfamiliar": ["deco"],
     "memorialmascotas": ["deco"],
-    "mascara1": ["deco"],
+"mascara1": ["deco"],
     "l001": ["deco"],
     "l002": ["deco"],
 
@@ -803,8 +807,8 @@ const PRODUCT_CATEGORY_MAPPING = {
     "altar12": ["nichos-y-altares"],
     "ca20": ["corazones-alados"],
     "ca21": ["corazones-alados"],
-    "comp9": ["deco"],
-    "comp12": ["deco"],
+    "comp9": ["corazones"],
+"comp12": ["deco"],
     "comp10": ["mexicanos-y-calacas"],
     "setfiguritas10": ["grabados"],
 "setfiguritas11": ["grabados"],
@@ -852,6 +856,16 @@ const PRODUCT_CATEGORY_MAPPING = {
     "figuritas20": ["grabados"],
     "figuritas21": ["navidad"],
     "hada1": ["grabados"],
+    "llavesnavidenas": ["navidad"],
+    "pokemon": ["grabados"],
+    "onepiece": ["grabados"],
+    "pirata": ["grabados"],
+    "copos": ["navidad"],
+    "st23": ["stencil"],
+    "noel": ["navidad"],
+    "carruajenavideno": ["pascua"],
+    "buzonnavidad2": ["navidad"],
+    "cascanueces2": ["navidad"],
 };
 
 function clasificarProducto(id, p) {

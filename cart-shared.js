@@ -863,9 +863,9 @@ const PRODUCT_CATEGORY_MAPPING = {
     "copos": ["navidad"],
     "st23": ["stencil"],
     "noel": ["navidad"],
-    "carruajenavideno": ["pascua"],
-    "buzonnavidad2": ["navidad"],
-    "cascanueces2": ["navidad"],
+    "carruajenavideno": ["navidad"],
+"buzonnavidad2": ["navidad"],
+"cascanueces2": ["navidad"],
 };
 
 function clasificarProducto(id, p) {
