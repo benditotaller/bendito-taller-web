@@ -4771,5 +4771,41 @@ const productos = {
         "medida_original": "37 x 19 cm (Base)",
         "unitario": 4300,
         "mayor": 3500
+    },
+    "carruajenavideno": {
+        "codigo": "Carruaje Navideño",
+        "nombre": "Carruaje Navideño",
+        "imagen": "img/carruajenavideno.webp",
+        "tipo": "simple",
+        "fecha_creacion": "2026-12-08",
+        "descripcion": "Silueta en Mdf 3 mm",
+        "medida_original": "27 X 23 Cm.",
+        "unitario": 2900,
+        "mayor": 2400
+    },
+    "buzonnavidad2": {
+        "codigo": "Buzon Navidad2",
+        "nombre": "Buzon Navidad2",
+        "imagen": "img/buzonnavidad2.webp",
+        "tipo": "simple",
+        "fecha_creacion": "2026-12-08",
+        "descripcion": "Buzón Navideño Mdf 3 mm",
+        "medida_original": "30 x 25 Cm",
+        "imagenes": [
+            "img/buzonnavidad2_2.webp"
+        ],
+        "unitario": 7800,
+        "mayor": 7000
+    },
+    "cascanueces2": {
+        "codigo": "Cascanueces2",
+        "nombre": "Cascanueces2",
+        "imagen": "img/cascanueces2.webp",
+        "tipo": "simple",
+        "fecha_creacion": "2026-12-08",
+        "descripcion": "Cascanueces en capas, con base.",
+        "medida_original": "30 x 11 Cm.",
+        "unitario": 3400,
+        "mayor": 2700
     }
 };

@@ -2176,10 +2176,10 @@ const productos = {
         "nombre": "copos",
         "imagen": "img/copos.webp",
         "tipo": "simple",
-        "mayor": 180,
+        "descripcion": "Copos de nieve Mdf 3 mm 4,5 cm unidad",
+        "medida_original": "4,5 cm",
         "unitario": 180,
-        "descripcion": "Juego de copos de nieve Mdf 3 mm 4,5 cm",
-        "medida_original": "4,5 cm"
+        "mayor": 180
     },
     "corarelicario": {
         "codigo": "Cora relicario",
@@ -4738,5 +4738,38 @@ const productos = {
         "medida_original": "24x23 cm.",
         "unitario": 3000,
         "mayor": 2200
+    },
+    "pirata": {
+        "codigo": "Pirata",
+        "nombre": "Pirata",
+        "imagen": "img/pirata.webp",
+        "tipo": "simple",
+        "fecha_creacion": "2026-11-21",
+        "descripcion": "Piarata pintable con accesorios",
+        "medida_original": "34 cm.",
+        "unitario": 2700,
+        "mayor": 2000
+    },
+    "st23": {
+        "codigo": "ST-23",
+        "nombre": "ST-23",
+        "imagen": "img/st23.webp",
+        "tipo": "simple",
+        "fecha_creacion": "2026-12-04",
+        "descripcion": "Stencil ladrillo",
+        "medida_original": "15 x13",
+        "unitario": 1500,
+        "mayor": 1500
+    },
+    "noel": {
+        "codigo": "Noel",
+        "nombre": "Noel",
+        "imagen": "img/noel.webp",
+        "tipo": "simple",
+        "fecha_creacion": "2026-12-04",
+        "descripcion": "Noel en capas con base",
+        "medida_original": "37 x 19 cm (Base)",
+        "unitario": 4300,
+        "mayor": 3500
     }
 };

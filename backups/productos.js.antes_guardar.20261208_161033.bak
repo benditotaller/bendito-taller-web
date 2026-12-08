@@ -2176,10 +2176,10 @@ const productos = {
         "nombre": "copos",
         "imagen": "img/copos.webp",
         "tipo": "simple",
-        "mayor": 180,
+        "descripcion": "Copos de nieve Mdf 3 mm 4,5 cm unidad",
+        "medida_original": "4,5 cm",
         "unitario": 180,
-        "descripcion": "Juego de copos de nieve Mdf 3 mm 4,5 cm",
-        "medida_original": "4,5 cm"
+        "mayor": 180
     },
     "corarelicario": {
         "codigo": "Cora relicario",
@@ -3135,12 +3135,12 @@ const productos = {
     "memorialmascotas": {
         "codigo": "Memorial Mascotas",
         "nombre": "Memorial Mascotas",
-        "imagen": "img/Memorial Mascotas.webp",
+        "imagen": "img/memorialmascotas.webp",
         "tipo": "simple",
-        "mayor": 3600,
-        "unitario": 2800,
         "descripcion": "retrato personalizable con el nombre de tu mascota",
-        "medida_original": "28 cm"
+        "medida_original": "28 cm",
+        "unitario": 2800,
+        "mayor": 3600
     },
     "mujerlunar": {
         "codigo": "mujerlunar",
@@ -4727,5 +4727,74 @@ const productos = {
         "medida_original": "25x21 Cm",
         "unitario": 2900,
         "mayor": 2000
+    },
+    "onepiece": {
+        "codigo": "One Piece",
+        "nombre": "One Piece",
+        "imagen": "img/onepiece.webp",
+        "tipo": "simple",
+        "fecha_creacion": "2026-11-21",
+        "descripcion": "Diseño en capas",
+        "medida_original": "24x23 cm.",
+        "unitario": 3000,
+        "mayor": 2200
+    },
+    "pirata": {
+        "codigo": "Pirata",
+        "nombre": "Pirata",
+        "imagen": "img/pirata.webp",
+        "tipo": "simple",
+        "fecha_creacion": "2026-11-21",
+        "descripcion": "Piarata pintable con accesorios",
+        "medida_original": "34 cm.",
+        "unitario": 2700,
+        "mayor": 2000
+    },
+    "st23": {
+        "codigo": "ST-23",
+        "nombre": "ST-23",
+        "imagen": "img/st23.webp",
+        "tipo": "simple",
+        "fecha_creacion": "2026-12-04",
+        "descripcion": "Stencil ladrillo",
+        "medida_original": "15 x13",
+        "unitario": 1500,
+        "mayor": 1500
+    },
+    "noel": {
+        "codigo": "Noel",
+        "nombre": "Noel",
+        "imagen": "img/noel.webp",
+        "tipo": "simple",
+        "fecha_creacion": "2026-12-04",
+        "descripcion": "Noel en capas con base",
+        "medida_original": "37 x 19 cm (Base)",
+        "unitario": 4300,
+        "mayor": 3500
+    },
+    "carruajenavideno": {
+        "codigo": "Carruaje Navideño",
+        "nombre": "Carruaje Navideño",
+        "imagen": "img/carruajenavideno.webp",
+        "tipo": "simple",
+        "fecha_creacion": "2026-12-08",
+        "descripcion": "Silueta en Mdf 3 mm",
+        "medida_original": "27 X 23 Cm.",
+        "unitario": 2900,
+        "mayor": 2400
+    },
+    "buzonnavidad2": {
+        "codigo": "Buzon Navidad2",
+        "nombre": "Buzon Navidad2",
+        "imagen": "img/buzonnavidad2.webp",
+        "tipo": "simple",
+        "fecha_creacion": "2026-12-08",
+        "descripcion": "Buzón Navideño Mdf 3 mm",
+        "medida_original": "30 x 25 Cm",
+        "imagenes": [
+            "img/buzonnavidad2_2.webp"
+        ],
+        "unitario": 7800,
+        "mayor": 7000
     }
 };
