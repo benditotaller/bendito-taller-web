@@ -644,10 +644,10 @@ const productos = {
         "nombre": "Buzón navidad",
         "imagen": "img/Buzón navidad.webp",
         "tipo": "simple",
-        "mayor": 3800,
-        "unitario": 4300,
         "descripcion": "Buzón Navideño Mdf 3 mm 22 x 18 cm.",
-        "medida_original": "22 x 18 cm"
+        "medida_original": "22 x 18 cm",
+        "unitario": 4700,
+        "mayor": 4000
     },
     "ca1": {
         "codigo": "CA1",

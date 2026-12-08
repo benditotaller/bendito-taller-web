@@ -586,7 +586,7 @@ const PRODUCT_CATEGORY_MAPPING = {
 "coronacascanueces": ["navidad"],
     "coronareno": ["navidad"],
     "buzonnavidad": ["navidad"],
-    "teatro": ["navidad"],
+"teatro": ["navidad"],
     "casademunecas1": ["navidad"],
     "duodeangeles": ["navidad"],
     "munecodenieve": ["navidad"],
