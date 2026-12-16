@@ -208,9 +208,84 @@
         });
     }
 
-    if (document.readyState === "loading") {
-        document.addEventListener("DOMContentLoaded", start);
-    } else {
+    function initHeroSnow() {
+        if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+            return;
+        }
+
+        const layer = document.getElementById("heroSnowLayer");
+        if (!layer) return;
+
+        const SNOWFLAKE_SVG =
+            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round">' +
+            '<line x1="12" y1="2" x2="12" y2="22"/>' +
+            '<line x1="3.34" y1="7" x2="20.66" y2="17"/>' +
+            '<line x1="20.66" y1="7" x2="3.34" y2="17"/>' +
+            '<path d="M9.5 4.5 L12 7 L14.5 4.5 M9.5 19.5 L12 17 L14.5 19.5"/>' +
+            '<path d="M4.8 10.2 L7.8 9.6 L7.2 6.6 M19.2 13.8 L16.2 14.4 L16.8 17.4"/>' +
+            '<path d="M7.2 17.4 L7.8 14.4 L4.8 13.8 M16.8 6.6 L16.2 9.6 L19.2 10.2"/>' +
+            "</svg>";
+
+        let lastMobile = null;
+
+        function updateFallDistance() {
+            const h = layer.offsetHeight || 360;
+            layer.style.setProperty("--hero-fall-dist", `${h + 24}px`);
+        }
+
+        function buildFlakes() {
+            const isMobile = window.innerWidth <= 640;
+            if (isMobile === lastMobile) {
+                updateFallDistance();
+                return;
+            }
+            lastMobile = isMobile;
+            layer.innerHTML = "";
+            updateFallDistance();
+
+            // Pocos copos bien distribuidos a lo ancho, proporcionados al tamaño de Papá Noel
+            const count = isMobile ? 11 : 18;
+            const minSize = isMobile ? 6 : 8;
+            const maxSize = isMobile ? 10 : 14;
+
+            for (let i = 0; i < count; i++) {
+                const flake = document.createElement("span");
+                flake.className = "hero-snowflake";
+                flake.innerHTML = SNOWFLAKE_SVG;
+
+                const slotWidth = 100 / count;
+                const leftPct = slotWidth * i + slotWidth * (0.2 + Math.random() * 0.6);
+                const size = minSize + Math.random() * (maxSize - minSize);
+                const dur = 7.5 + Math.random() * 5.5;
+                const delay = -(Math.random() * dur);
+                const sway = (Math.random() < 0.5 ? -1 : 1) * (12 + Math.random() * 14);
+                const rot = (Math.random() < 0.5 ? -1 : 1) * (100 + Math.random() * 110);
+                const opacity = 0.62 + Math.random() * 0.28;
+
+                flake.style.left = `${leftPct.toFixed(2)}%`;
+                flake.style.setProperty("--flake-size", `${size.toFixed(1)}px`);
+                flake.style.setProperty("--flake-dur", `${dur.toFixed(2)}s`);
+                flake.style.setProperty("--flake-delay", `${delay.toFixed(2)}s`);
+                flake.style.setProperty("--flake-sway", `${sway.toFixed(1)}px`);
+                flake.style.setProperty("--flake-rot", `${rot.toFixed(0)}deg`);
+                flake.style.setProperty("--flake-opacity", opacity.toFixed(2));
+
+                layer.appendChild(flake);
+            }
+        }
+
+        buildFlakes();
+        window.addEventListener("resize", buildFlakes, { passive: true });
+    }
+
+    function boot() {
+        initHeroSnow();
         start();
+    }
+
+    if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", boot);
+    } else {
+        boot();
     }
 })();
