@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 115">
+  <defs>
+    <linearGradient id="boxFront" x1="0%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#ef4a43"/>
+      <stop offset="35%" stop-color="#d7322f"/>
+      <stop offset="100%" stop-color="#8f1418"/>
+    </linearGradient>
+    <linearGradient id="boxSide" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c4282b"/>
+      <stop offset="55%" stop-color="#9d181c"/>
+      <stop offset="100%" stop-color="#5f0b10"/>
+    </linearGradient>
+    <linearGradient id="lidTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff7a72"/>
+      <stop offset="45%" stop-color="#e84540"/>
+      <stop offset="100%" stop-color="#b32125"/>
+    </linearGradient>
+    <linearGradient id="lidFront" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0524b"/>
+      <stop offset="100%" stop-color="#a81a1f"/>
+    </linearGradient>
+    <linearGradient id="lidSide" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c82a2d"/>
+      <stop offset="100%" stop-color="#741013"/>
+    </linearGradient>
+    <linearGradient id="goldRibbon" x1="0%" y1="0%" x2="30%" y2="100%">
+      <stop offset="0%" stop-color="#fff6c9"/>
+      <stop offset="18%" stop-color="#f7d86a"/>
+      <stop offset="45%" stop-color="#e8b93a"/>
+      <stop offset="70%" stop-color="#c98a18"/>
+      <stop offset="100%" stop-color="#9a5f08"/>
+    </linearGradient>
+    <linearGradient id="goldRibbonDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2cf63"/>
+      <stop offset="50%" stop-color="#d79b24"/>
+      <stop offset="100%" stop-color="#8f5608"/>
+    </linearGradient>
+    <linearGradient id="goldSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fff8d8" stop-opacity="0.0"/>
+      <stop offset="45%" stop-color="#fff6bf" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fff8d8" stop-opacity="0.0"/>
+    </linearGradient>
+    <radialGradient id="bowInner" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffeaa0"/>
+      <stop offset="100%" stop-color="#c88714"/>
+    </radialGradient>
+    <filter id="giftShadow" x="-15%" y="-10%" width="135%" height="140%">
+      <feDropShadow dx="0" dy="5" stdDeviation="3.2" flood-color="#2a1710" flood-opacity="0.35"/>
+    </filter>
+    <filter id="softBlur" x="-5%" y="-5%" width="110%" height="110%">
+      <feGaussianBlur stdDeviation="0.6"/>
+    </filter>
+    <pattern id="paperGrain" x="0" y="0" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="none"/>
+      <circle cx="1" cy="1" r="0.35" fill="#000" opacity="0.03"/>
+      <circle cx="4" cy="3" r="0.3" fill="#fff" opacity="0.04"/>
+      <circle cx="2.5" cy="5" r="0.25" fill="#000" opacity="0.02"/>
+    </pattern>
+  </defs>
+
+  <g filter="url(#giftShadow)">
+    <!-- soft ground shadow -->
+    <ellipse cx="56" cy="101" rx="42" ry="7" fill="#3a2118" opacity="0.18" filter="url(#softBlur)"/>
+
+    <!-- Box body -->
+    <polygon points="16,44 62,56 62,102 16,88" fill="url(#boxFront)" stroke="#6c1012" stroke-width="1.1" stroke-linejoin="round"/>
+    <polygon points="62,56 96,42 96,86 62,102" fill="url(#boxSide)" stroke="#580b0d" stroke-width="1.1" stroke-linejoin="round"/>
+    <!-- paper grain on body -->
+    <polygon points="16,44 62,56 62,102 16,88" fill="url(#paperGrain)" opacity="0.7"/>
+    <polygon points="62,56 96,42 96,86 62,102" fill="url(#paperGrain)" opacity="0.55"/>
+
+    <!-- subtle face highlights/shading -->
+    <polygon points="16,44 28,47.2 28,91.2 16,88" fill="#fff" opacity="0.06"/>
+    <polygon points="62,56 96,42 96,52 62,66" fill="#000" opacity="0.08"/>
+    <polygon points="86,46 96,42 96,86 86,90.5" fill="#000" opacity="0.12"/>
+
+    <!-- inner shadow under lid -->
+    <polygon points="16,44 62,56 96,42 96,49 62,63 16,50" fill="#3d0507" opacity="0.32"/>
+
+    <!-- Vertical ribbons on box faces -->
+    <polygon points="33.5,48.7 44.5,51.6 44.5,96.8 33.5,93.8" fill="url(#goldRibbonDark)"/>
+    <polygon points="36,49.4 42.5,51.1 42.5,96.2 36,94.4" fill="url(#goldRibbon)"/>
+    <polygon points="37.2,49.8 39.2,50.3 39.2,95.2 37.2,94.7" fill="url(#goldSheen)" opacity="0.8"/>
+    <polygon points="74,51 84,46.8 84,91.8 74,96.2" fill="url(#goldRibbonDark)"/>
+    <polygon points="76,50.5 82.5,47.8 82.5,92.2 76,95.2" fill="url(#goldRibbon)"/>
+    <polygon points="77.2,50.3 79,49.6 79,93.8 77.2,94.6" fill="url(#goldSheen)" opacity="0.55"/>
+
+    <!-- Lid top -->
+    <polygon points="12,35 50,24 100,35 62,48" fill="url(#lidTop)" stroke="#7a1214" stroke-width="1.1" stroke-linejoin="round"/>
+    <polygon points="12,35 50,24 100,35 62,48" fill="url(#paperGrain)" opacity="0.45"/>
+    <!-- lid top highlight -->
+    <polygon points="24,33 50,25.5 76,33 62,36.5" fill="#fff" opacity="0.13"/>
+    <polygon points="50,24 62,27 62,48 50,44" fill="#000" opacity="0.04"/>
+
+    <!-- Lid front and side -->
+    <polygon points="12,35 62,48 62,57 12,44" fill="url(#lidFront)" stroke="#6c1012" stroke-width="1.1" stroke-linejoin="round"/>
+    <polygon points="62,48 100,35 100,44 62,57" fill="url(#lidSide)" stroke="#580b0d" stroke-width="1.1" stroke-linejoin="round"/>
+    <polygon points="12,35 62,48 62,57 12,44" fill="url(#paperGrain)" opacity="0.5"/>
+    <polygon points="62,48 100,35 100,44 62,57" fill="url(#paperGrain)" opacity="0.4"/>
+    <polygon points="12,35 22,37.6 22,46.6 12,44" fill="#fff" opacity="0.06"/>
+    <polygon points="90,37.8 100,35 100,44 90,46.8" fill="#000" opacity="0.10"/>
+
+    <!-- Ribbon across lid top -->
+    <polygon points="31,29.5 41,26.7 85,38 75,41.2" fill="url(#goldRibbonDark)"/>
+    <polygon points="32.5,30.2 40,28 83,39 75.5,41" fill="url(#goldRibbon)"/>
+    <polygon points="34,30.2 39,28.8 80,39.2 75,40.5" fill="url(#goldSheen)" opacity="0.45"/>
+
+    <!-- Ribbon on lid front/side -->
+    <polygon points="31,40.2 41,42.8 41,52 31,49.2" fill="url(#goldRibbon)"/>
+    <polygon points="33,40.8 39,42.3 39,51.2 33,49.6" fill="url(#goldSheen)" opacity="0.55"/>
+    <polygon points="74.5,43.8 84.5,40.4 84.5,49.6 74.5,53" fill="url(#goldRibbonDark)"/>
+    <polygon points="76.2,43.5 82.8,41.2 82.8,49.8 76.2,52.2" fill="url(#goldRibbon)"/>
+
+    <!-- Bow tails -->
+    <path d="M53 34 L40 46 L44 49 L55 36 Z" fill="url(#goldRibbonDark)" stroke="#8f5a07" stroke-width="0.7"/>
+    <path d="M54 34 L44 45 L47 46.8 L55.5 36 Z" fill="url(#goldRibbon)"/>
+    <path d="M59 34 L72 45 L68 48 L57 36 Z" fill="url(#goldRibbonDark)" stroke="#8f5a07" stroke-width="0.7"/>
+    <path d="M58 34 L68 44 L65.5 46 L56.5 36 Z" fill="url(#goldRibbon)"/>
+
+    <!-- Bow loops -->
+    <path d="M55 33 C42 16, 24 20, 33 32 C39 38, 49 37, 55 33 Z" fill="url(#goldRibbon)" stroke="#8f5a07" stroke-width="1"/>
+    <path d="M52 32 C43 22, 32 24, 36 31 C40 35, 47 35, 52 32 Z" fill="url(#bowInner)" opacity="0.95"/>
+    <path d="M46 31 C41 26, 36 28, 38 31.5 C40 33.5, 44 33.5, 46 31 Z" fill="#b06a10" opacity="0.35"/>
+
+    <path d="M57 33 C69 14, 88 20, 78 32 C72 38, 63 37, 57 33 Z" fill="url(#goldRibbonDark)" stroke="#8f5a07" stroke-width="1"/>
+    <path d="M60 32 C68 21, 80 24, 75 31 C71 35, 64 35, 60 32 Z" fill="url(#goldRibbon)"/>
+    <path d="M66 30.5 C71 25.5, 76 27.5, 74 31 C72 33.2, 68 33.2, 66 30.5 Z" fill="#a8620d" opacity="0.30"/>
+
+    <!-- Bow center knot -->
+    <ellipse cx="56" cy="33" rx="6.2" ry="5" fill="url(#goldRibbon)" stroke="#8f5a07" stroke-width="1"/>
+    <ellipse cx="55" cy="32" rx="3.2" ry="2.4" fill="#fff3b8" opacity="0.45"/>
+  </g>
+</svg>

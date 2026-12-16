@@ -3131,6 +3131,75 @@ body.modal-open {
     overflow: hidden !important;
 }
 
+/* --- DECORACIONES NAVIDE�AS EN TARJETAS (siempre visibles) --- */
+.card-deco-sticker {
+    position: absolute;
+    z-index: 6;
+    pointer-events: none;
+    user-select: none;
+    filter: drop-shadow(0 4px 6px rgba(0,0,0,0.18));
+    transform-origin: center bottom;
+}
+.card-deco-sticker.sticker-gift-br {
+    right: -6px;
+    bottom: -2px;
+    width: 88px;
+    height: auto;
+}
+.card-deco .card-deco-sticker.sticker-gift-br {
+    right: 54px;
+}
+.card-mistico .card-deco-sticker.sticker-gift-br {
+    right: 54px;
+}
+.card-deco-sticker.sticker-gift-bl {
+    left: 44px;
+    bottom: -2px;
+    width: 88px;
+    height: auto;
+}
+.card-deco-sticker.sticker-hat {
+    top: 18px;
+    left: calc(50% + 78px);
+    width: 89px;
+    height: auto;
+    transform: rotate(18deg);
+    transform-origin: center center;
+    filter: drop-shadow(0 4px 6px rgba(0,0,0,0.2));
+    z-index: 7;
+}
+.card-deco-sticker.sticker-mistletoe {
+    top: 18px;
+    right: 6%;
+    left: auto;
+    width: 75px;
+    height: auto;
+    transform: rotate(40deg);
+    transform-origin: top center;
+}
+
+@media (max-width: 768px) {
+    .card-deco-sticker.sticker-gift-br,
+    .card-deco-sticker.sticker-gift-bl { width: 68px; bottom: -2px; }
+    .card-deco-sticker.sticker-gift-br { right: -4px; }
+    .card-deco .card-deco-sticker.sticker-gift-br { right: 56px; }
+    .card-mistico .card-deco-sticker.sticker-gift-br { right: 56px; }
+    .card-deco-sticker.sticker-gift-bl { left: 46px; }
+    .card-deco-sticker.sticker-hat { width: 70px; top: 16px; left: calc(50% + 56px); }
+    .card-deco-sticker.sticker-mistletoe { width: 60px; top: 16px; right: 5%; left: auto; transform: rotate(40deg); }
+}
+
+@media (max-width: 480px) {
+    .card-deco-sticker.sticker-gift-br,
+    .card-deco-sticker.sticker-gift-bl { width: 56px; bottom: -2px; }
+    .card-deco-sticker.sticker-gift-br { right: -4px; }
+    .card-deco .card-deco-sticker.sticker-gift-br { right: 56px; }
+    .card-mistico .card-deco-sticker.sticker-gift-br { right: 56px; }
+    .card-mistico .card-deco-sticker.sticker-gift-br { right: 56px; }
+    .card-deco-sticker.sticker-gift-bl { left: 46px; }
+    .card-deco-sticker.sticker-hat { width: 55px; top: 22px; left: calc(50% + 42px); }
+    .card-deco-sticker.sticker-mistletoe { width: 50px; top: 18px; right: 4%; left: auto; transform: rotate(40deg); }
+}
 /* ---- ETIQUETAS FLOTANTES DE CATEGORÍA (Nuevos Diseños / Ofertas) ---- */
 .card-tag {
     position: absolute;
