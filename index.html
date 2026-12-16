@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cinzel:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,700;1,400&family=Dancing+Script:wght@400;700&family=Great+Vibes&family=Inter:wght@300;400;600;700&family=Lora:ital,wght@0,400;0,700;1,400&family=Merriweather:wght@300;400;700&family=Montserrat:wght@300;400;600;700&family=Outfit:wght@300;400;600;700;900&family=Parisienne&family=Petit+Formal+Script&family=Pinyon+Script&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;600;700&family=Sacramento&display=swap" rel="stylesheet">
     
-    <link rel="stylesheet" href="styles.css?v=2.1">
+    <link rel="stylesheet" href="styles.css?v=2.2">
 
 </head>
 <body>
@@ -133,47 +133,31 @@
         </div>
     </nav>
 
-    <!-- HERO BANNER -->
-    <!--
-    <header class="hero-section" style="position: relative; display: flex; align-items: center; justify-content: center; background: transparent; padding: 0; border: none; overflow: hidden;">
-        <img src="img/logo_transparente.gif" alt="Bendito Taller" style="position: relative; z-index: 2; height: 1200px; max-height: 90vh; width: auto; max-width: 95%; mix-blend-mode: multiply; display: block; margin: -120px auto;">
-    </header>
-    -->
-    <header class="hero-section" style="position: relative; display: flex; align-items: center; justify-content: center; background: linear-gradient(rgba(229, 218, 203, 0.7), rgba(229, 218, 203, 0.7)), #e5dacb url('img/fondo logo.webp') no-repeat center center; background-size: cover; padding: 10px 0; border: none; overflow: hidden;">
-        <img src="img/logo_madera_sin_fondo.webp" alt="Bendito Taller" style="position: relative; z-index: 2; height: 340px; max-height: 40vh; width: auto; max-width: 90%; display: block; margin: 0 auto; filter: drop-shadow(0 10px 20px rgba(0,0,0,0.08));">
-    </header>
+    <!-- HERO BANNER + ANIMACIÓN PAPÁ NOEL 3D -->
+    <div class="hero-santa-stage" id="heroSantaStage">
+        <!--
+        <header class="hero-section" style="position: relative; display: flex; align-items: center; justify-content: center; background: transparent; padding: 0; border: none; overflow: hidden;">
+            <img src="img/logo_transparente.gif" alt="Bendito Taller" style="position: relative; z-index: 2; height: 1200px; max-height: 90vh; width: auto; max-width: 95%; mix-blend-mode: multiply; display: block; margin: -120px auto;">
+        </header>
+        -->
+        <header class="hero-section" style="position: relative; display: flex; align-items: center; justify-content: center; background: linear-gradient(rgba(229, 218, 203, 0.7), rgba(229, 218, 203, 0.7)), #e5dacb url('img/fondo logo.webp') no-repeat center center; background-size: cover; padding: 10px 0; border: none; overflow: hidden;">
+            <img id="heroLogoImg" src="img/logo_madera_sin_fondo.webp" alt="Bendito Taller" class="hero-wood-logo" style="position: relative; z-index: 2; height: 340px; max-height: 40vh; width: auto; max-width: 90%; display: block; margin: 0 auto; filter: drop-shadow(0 10px 20px rgba(0,0,0,0.08));">
+        </header>
 
-
-    <!-- BANNER DECORATIVO (ESTILO PREMIUM REFLEJADO) - HISTORIAL GUARDADO -->
-    <!--
-    <div class="decor-banner-container" style="margin-top: 0; max-width: 100%; padding: 0;">
-        <div class="decor-banner-custom" style="border-radius: 0; border-left: none; border-right: none;">
-            <div class="banner-branches left-branches">
-                <img src="img/rama1.webp" alt="Rama Izquierda 1" class="branch-img branch-single">
-                <img src="img/rama31.webp" alt="Rama Izquierda 2" class="branch-img branch-second">
-            </div>
-
-            <div class="decor-banner-content">
-                <h3 class="decor-banner-title">Insumos en corte láser para tus proyectos y manualidades.</h3>
-                <p class="decor-banner-text">Diseños propios y originales, creados por nosotros, especialmente para ti.</p>
-            </div>
-
-            <div class="banner-branches right-branches">
-                <img src="img/rama1.webp" alt="Rama Derecha 1" class="branch-img branch-single">
-                <img src="img/rama31.webp" alt="Rama Derecha 2" class="branch-img branch-second">
+        <!-- NUEVO BANNER DECORATIVO CON PUNTOS INTERACTIVOS -->
+        <div class="decor-banner-container" style="margin-top: 0; max-width: 100%; padding: 0;">
+            <div class="dots-banner-container" id="heroSalmonBanner" style="background-color: #E6BDB3;">
+                <div class="dots-banner-content">
+                    <h3 class="dots-banner-title" style="font-size: 25px; color: #1c1c1c; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: bold; font-style: normal;">Insumos en corte láser para tus proyectos y manualidades.</h3>
+                    <p class="dots-banner-text" style="font-size: 20px; color: #1c1c1c; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: bold; font-style: normal;">Diseños propios y originales, creados por nosotros, especialmente para ti.</p>
+                </div>
             </div>
         </div>
-    </div>
-    -->
 
-    <!-- NUEVO BANNER DECORATIVO CON PUNTOS INTERACTIVOS -->
-    <div class="decor-banner-container" style="margin-top: 0; max-width: 100%; padding: 0;">
-        <div class="dots-banner-container" style="background-color: #E6BDB3;">
-                        <div class="dots-banner-content">
-                            <h3 class="dots-banner-title" style="font-size: 25px; color: #1c1c1c; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: bold; font-style: normal;">Insumos en corte láser para tus proyectos y manualidades.</h3>
-                            <p class="dots-banner-text" style="font-size: 20px; color: #1c1c1c; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: bold; font-style: normal;">Diseños propios y originales, creados por nosotros, especialmente para ti.</p>
-                        </div>
-                    </div>
+        <div id="santaSleighRunner" class="santa-sleigh-runner" aria-hidden="true">
+            <div class="santa-sparkle santa-sparkle-1"></div>
+            <div class="santa-sparkle santa-sparkle-2"></div>
+        </div>
     </div>
 
     <!-- EXPLORA CATEGORIAS -->
@@ -570,6 +554,7 @@
     <script src="productos.js"></script>
     <script src="cart-shared.js"></script>
     <script src="script.js"></script>
+    <script src="santa-banner.js" defer></script>
     <script>
         // Intersection Observer para efecto hover automático al escrolear en celulares
         function initMobileObserver() {

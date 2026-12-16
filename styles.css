@@ -3830,3 +3830,106 @@ body.modal-open {
     color: #fffcf8;
 }
 
+/* ==========================
+   ANIMACIÓN PAPÁ NOEL 3D SOBRE BANNER
+========================== */
+.hero-santa-stage {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.santa-sleigh-runner {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 272px;
+    height: 170px;
+    background-image: url('img/santa_sleigh_3d_sprite.webp');
+    background-repeat: no-repeat;
+    background-size: 400% 400%;
+    background-position: 0% 0%;
+    z-index: 12;
+    pointer-events: none;
+    opacity: 0;
+    will-change: transform, opacity, background-position;
+    filter: drop-shadow(0 6px 10px rgba(75, 55, 45, 0.25));
+    transform: translate3d(-320px, 0, 0);
+    transition: opacity 0.25s ease;
+}
+
+.santa-sleigh-runner.is-visible {
+    opacity: 1;
+}
+
+/* Destellos sutiles junto al paño cuando limpia el logo */
+.santa-sparkle {
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    opacity: 0;
+    pointer-events: none;
+    background: radial-gradient(circle, rgba(255, 250, 210, 0.98) 0%, rgba(255, 215, 110, 0.7) 40%, rgba(255, 215, 110, 0) 72%);
+    clip-path: polygon(50% 0%, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0% 50%, 38% 38%);
+}
+
+.santa-sparkle-1 {
+    left: 42%;
+    top: 12%;
+}
+
+.santa-sparkle-2 {
+    left: 48%;
+    top: 26%;
+    width: 14px;
+    height: 14px;
+}
+
+.santa-sleigh-runner.is-wiping .santa-sparkle-1 {
+    animation: santaSparklePop 0.65s ease-in-out infinite;
+}
+
+.santa-sleigh-runner.is-wiping .santa-sparkle-2 {
+    animation: santaSparklePop 0.65s ease-in-out 0.3s infinite;
+}
+
+@keyframes santaSparklePop {
+    0%, 100% {
+        opacity: 0;
+        transform: scale(0.4) rotate(0deg);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.15) rotate(35deg);
+    }
+}
+
+.hero-wood-logo {
+    transition: filter 0.45s ease;
+}
+
+.hero-wood-logo.is-cleaning {
+    filter: drop-shadow(0 10px 24px rgba(255, 224, 150, 0.45)) brightness(1.06) !important;
+}
+
+@media (max-width: 900px) {
+    .santa-sleigh-runner {
+        width: 208px;
+        height: 130px;
+    }
+}
+
+@media (max-width: 560px) {
+    .santa-sleigh-runner {
+        width: 160px;
+        height: 100px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .santa-sleigh-runner {
+        display: none !important;
+    }
+}
+
+
