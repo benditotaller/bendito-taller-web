@@ -217,7 +217,8 @@
         if (!layer) return;
 
         const SNOWFLAKE_SVG =
-            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round">' +
+            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round">' +
+            '<circle cx="12" cy="12" r="2.1" fill="currentColor" stroke="none"/>' +
             '<line x1="12" y1="2" x2="12" y2="22"/>' +
             '<line x1="3.34" y1="7" x2="20.66" y2="17"/>' +
             '<line x1="20.66" y1="7" x2="3.34" y2="17"/>' +
@@ -244,9 +245,9 @@
             updateFallDistance();
 
             // Pocos copos bien distribuidos a lo ancho, proporcionados al tamaño de Papá Noel
-            const count = isMobile ? 11 : 18;
-            const minSize = isMobile ? 6 : 8;
-            const maxSize = isMobile ? 10 : 14;
+            const count = isMobile ? 13 : 22;
+            const minSize = isMobile ? 9 : 12;
+            const maxSize = isMobile ? 15 : 20;
 
             for (let i = 0; i < count; i++) {
                 const flake = document.createElement("span");
@@ -260,7 +261,7 @@
                 const delay = -(Math.random() * dur);
                 const sway = (Math.random() < 0.5 ? -1 : 1) * (12 + Math.random() * 14);
                 const rot = (Math.random() < 0.5 ? -1 : 1) * (100 + Math.random() * 110);
-                const opacity = 0.62 + Math.random() * 0.28;
+                const opacity = 0.78 + Math.random() * 0.2;
 
                 flake.style.left = `${leftPct.toFixed(2)}%`;
                 flake.style.setProperty("--flake-size", `${size.toFixed(1)}px`);

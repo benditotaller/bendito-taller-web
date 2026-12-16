@@ -3946,13 +3946,16 @@ body.modal-open {
 
 .hero-snowflake {
     position: absolute;
-    top: -20px;
-    width: var(--flake-size, 11px);
-    height: var(--flake-size, 11px);
-    color: rgba(255, 255, 255, 0.96);
+    top: -28px;
+    width: var(--flake-size, 15px);
+    height: var(--flake-size, 15px);
+    color: #ffffff;
     opacity: 0;
     will-change: transform, opacity;
-    filter: drop-shadow(0 1px 2px rgba(120, 98, 82, 0.34));
+    filter:
+        drop-shadow(0 0 4px rgba(255, 255, 255, 0.95))
+        drop-shadow(0 0 9px rgba(255, 246, 215, 0.85))
+        drop-shadow(0 1px 2px rgba(120, 98, 82, 0.35));
     animation: heroSnowFall var(--flake-dur, 10s) linear var(--flake-delay, 0s) infinite;
 }
 
