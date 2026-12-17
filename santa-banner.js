@@ -195,12 +195,27 @@
             rafId = requestAnimationFrame(tick);
         }
 
-        // Precargar el sprite sheet antes de iniciar el primer recorrido
+        // Precargar el sprite sheet antes de iniciar el primer recorrido.
+        // Si falla la precarga (red/caché) o tarda mucho, iniciamos igual para no quedar colgado.
         const preload = new Image();
-        preload.onload = () => {
+        let started = false;
+        function beginCycle() {
+            if (started) return;
+            started = true;
             restartTimer = setTimeout(runCycle, INITIAL_DELAY_MS);
+        }
+        preload.onload = beginCycle;
+        preload.onerror = () => {
+            console.warn("[santa-banner] No se pudo precargar el sprite:", SPRITE_SRC);
+            beginCycle();
         };
         preload.src = SPRITE_SRC;
+        // Fallback: si onload/onerror no disparan (casos raros de caché/webview), arrancar igual.
+        setTimeout(() => {
+            if (!started && !preload.complete) {
+                beginCycle();
+            }
+        }, 2500);
 
         window.addEventListener("beforeunload", () => {
             if (rafId) cancelAnimationFrame(rafId);

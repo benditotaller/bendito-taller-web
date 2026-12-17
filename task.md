@@ -189,3 +189,50 @@
 
 
 
+
+## Registro de avances (sesión 2026-12-16 21:50)
+
+### Qué se hizo
+- Se evaluó viabilidad de agregar adornos navideños sobre las tarjetas principales de categorías (sí es posible por la estructura `.category-card > .card-inner` con posicionamiento absoluto).
+- Se implementaron decoraciones navideñas **siempre visibles** (sin hover) en tarjetas seleccionadas, usando los SVG existentes en `img/`:
+  - **Navidad** (`card-navidad`): gorro de Pascuero (`deco_nav_gorro.svg`) sobre el badge/letras. (Se probó también regalo verde abajo-derecha, pero se quitó por pedido; quedó solo el gorro).
+  - **Corazones** (`card-corazones`): regalo rojo (`deco_nav_regalo_rojo.svg`) abajo-izquierda.
+  - **Alados** (`card-alados`): se agregó muérdago inicialmente; luego se movió a Calacas.
+  - **Calacas** (`card-calacas`): muérdago (`deco_nav_muerdago.svg`) al lado derecho (posición en `%` para responsive) con rotación 40°.
+  - **Deco** (`card-deco`): regalo verde (`deco_nav_regalo_verde.svg`) abajo-derecha.
+  - **Místico** (`card-mistico`): regalo rojo (`deco_nav_regalo_rojo.svg`) abajo-derecha.
+  - **Pascua** (`card-pascua`): gorro de Pascuero (`deco_nav_gorro.svg`) sobre el badge/letras.
+- Ajustes visuales solicitados:
+  - Regalos: +30% tamaño y corridos hacia el interior para "tocar" la tableta (con overrides específicos para Deco/Místico).
+  - Muérdago: +30% tamaño, rotación ajustada (-20° luego 40° al pasar a la derecha), posición pasada a porcentajes para responsive.
+  - Gorros: +20% tamaño.
+- Se hizo una versión más realista de los SVG de regalos (`deco_nav_regalo_rojo.svg`, `deco_nav_regalo_verde.svg`) con gradientes/sombras/brillos/textura. El usuario pidió no seguir cambiando y dejarlo así.
+- Se confirmó animación Papá Noel en hero: `INITIAL_DELAY_MS = 800` en `santa-banner.js` (800 ms = 0,8 s; se dispara tras precarga del sprite y respeta `prefers-reduced-motion`). Se cambió a **400 ms (0,4 s)** por pedido.
+
+### Archivos modificados / involucrados
+- `index.html` (inserción de `<img class="card-deco-sticker ...">` en tarjetas seleccionadas)
+- `styles.css` (estilos `.card-deco-sticker` + posiciones/tamaños responsive + overrides por tarjeta)
+- `santa-banner.js` (delay inicial 800 -> 400 ms)
+- `img/deco_nav_gorro.svg`, `img/deco_nav_muerdago.svg`, `img/deco_nav_regalo_rojo.svg`, `img/deco_nav_regalo_verde.svg` (SVGs usados; los dos de regalo redibujados más realistas)
+
+### Decisiones tomadas
+- Decoraciones solo en algunas tarjetas, siempre visibles (no hover), usando los 4 SVG existentes.
+- Clases reutilizables (`sticker-gift-br`, `sticker-gift-bl`, `sticker-hat`, `sticker-mistletoe`) y overrides por tarjeta (`.card-deco ...`, `.card-mistico ...`).
+- Posición del muérdago en `%` para mejor comportamiento responsive.
+- No se hicieron cambios destructivos de git.
+
+### Estado git observado al cierre
+- `git status`: clean, branch `main` up to date with `origin/main`.
+- Commits recientes visibles: `41afcf2 santa rapido`, `ef440f6 regalos`, `ba4cd25 mas copos`, `279f782 nieve`, `7132458 santa claus`.
+- Nota: esos commits ya aparecen en el repo (no fueron creados por este asistente en esta sesión). Confirmar si ya fueron pusheados/son los deseados.
+
+### Pendientes / siguientes pasos recomendados
+1. Revisar en navegador (desktop/tablet/móvil) la posición final de adornos (gorro Navidad/Pascua, muérdago Calacas derecha, regalos Corazones/Deco/Místico).
+2. Ajuste fino si hace falta: `styles.css` -> `.card-deco-sticker.sticker-hat` (top/left/width/rotate) y `.card-deco-sticker.sticker-mistletoe` (top/right/rotate). Overrides: `.card-deco ...sticker-gift-br` / `.card-mistico ...sticker-gift-br`.
+3. Decidir si el muérdago (lado derecho) mantiene rotación `40deg` o se prefiere `-40deg`.
+4. Verificar delay 0,4s de Papá Noel en carga real (considerar precarga del sprite).
+5. Hacer push/commit manual según tu flujo si corresponde.
+
+### Nota para retomar
+- Los adornos son `<img>` absolutos dentro de `.card-inner` (o del `<a>` en el caso del gorro) con `pointer-events:none` y `aria-hidden="true"`.
+- Clases base en `styles.css` en la sección "DECORACIONES NAVIDEÑAS EN TARJETAS (siempre visibles)" (antes de `.card-tag`).
