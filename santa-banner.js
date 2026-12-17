@@ -11,7 +11,7 @@
     const GALLOP_FRAME_MS = 90;
     const WIPE_FRAME_MS = 115;
     const REST_BETWEEN_PASSES_MS = 4000;
-    const INITIAL_DELAY_MS = 800;
+    const INITIAL_DELAY_MS = 400;
 
     // Secuencia de limpieza en índices 0..15 de la grilla 4x4:
     // 8=detenido sentado, 9=de pie, 10=sube paño, 11..14=limpia, 15=sentado listo
