@@ -236,3 +236,38 @@
 ### Nota para retomar
 - Los adornos son `<img>` absolutos dentro de `.card-inner` (o del `<a>` en el caso del gorro) con `pointer-events:none` y `aria-hidden="true"`.
 - Clases base en `styles.css` en la sección "DECORACIONES NAVIDEÑAS EN TARJETAS (siempre visibles)" (antes de `.card-tag`).
+
+## Registro de avances (sesión 2026-12-17)
+
+### Qué se hizo
+- Se diagnosticó por qué la animación de Papá Noel (sprite sobre el hero/logo) no se veía en algunos celulares (ej. Samsung Z Flip 3 de la usuaria), aunque los SVG decorativos sí se veían.
+- Causas probables identificadas:
+  1. **`prefers-reduced-motion: reduce`** activo (accesibilidad/ahorro animaciones): `santa-banner.js` no inicia y `styles.css` oculta `.santa-sleigh-runner`/`.hero-snow-layer`.
+  2. **Precarga del sprite WebP quedaba colgada/fallaba**: la animación solo arrancaba en `preload.onload` de `img/santa_sleigh_3d_sprite.webp` (~316 KB), sin manejo de `onerror` ni timeout.
+  3. **Caché vieja** en el dispositivo.
+- Se aplicó parche de robustez en `santa-banner.js`:
+  - `beginCycle()` con guard `started` para evitar doble arranque.
+  - `preload.onerror` registra warning y arranca igual.
+  - Fallback con `setTimeout` (2500 ms) para arrancar si `onload/onerror` no disparan.
+  - Se mantiene el respeto a `prefers-reduced-motion` (no se removió).
+- Se verificó sintaxis JS con `node --check santa-banner.js` (OK).
+
+### Archivos modificados
+- `santa-banner.js` (robustez de precarga/arranque de la animación).
+- `task.md` (este registro).
+
+### Decisiones tomadas
+- No desactivar `prefers-reduced-motion` (accesibilidad).
+- No hacer commit/push (no solicitado).
+- No agregar fallback PNG del sprite por ahora; evaluar según prueba real.
+
+### Pendientes / siguientes pasos recomendados
+1. **Probar en el Z Flip 3** (modo incógnito/recarga forzada, Chrome actualizado, Wi-Fi): confirmar si ahora aparece Papá Noel.
+2. Verificar en ese dispositivo: ajuste "Quitar animaciones/Reducir movimiento" y modos de ahorro de batería.
+3. Probar carga directa de `img/santa_sleigh_3d_sprite.webp` en el celular afectado.
+4. Si aún falla por compatibilidad WebP/webview antigua, agregar fallback PNG del sprite y lógica de selección (`<picture>` no aplica aquí; sería fallback en JS/CSS background-image).
+5. Hacer commit/push/deploy manual cuando confirmes el resultado (incluye `task.md` modificado previo + este cambio).
+
+### Nota para retomar
+- Cambio clave en `santa-banner.js`: bloque de precarga (líneas cercanas al final de `start()`) ahora usa `beginCycle()`, `onerror` y timeout de 2500 ms.
+- `task.md` ya tenía cambios locales previos al inicio de esta sesión; se mantuvieron y se agregó este registro.

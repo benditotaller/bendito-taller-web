@@ -1058,3 +1058,13 @@ Se ha implementado una reestructuraciÃ³n de la barra de navegaciÃ³n superior (na
 
 
 
+
+
+## 129. Robustez en arranque de animación Papá Noel (hero)
+
+- **Problema reportado**: algunos usuarios (ej. Samsung Z Flip 3) no veían la animación de Papá Noel sobre el logo, aunque sí veían los SVG decorativos de tarjetas.
+- **Causa probable**: la animación esperaba solo preload.onload del sprite img/santa_sleigh_3d_sprite.webp; si la precarga fallaba o quedaba colgada, nunca iniciaba. También se confirma que prefers-reduced-motion desactiva la animación por diseño (accesibilidad).
+- **Fix en santa-banner.js**: se agregó eginCycle() con guard anti-doble-arranque, manejo onerror (log + arranque) y fallback por timeout (2500 ms) para iniciar aunque la precarga no dispare eventos.
+- **Verificación**: 
+ode --check santa-banner.js OK.
+- **Pendiente**: probar en dispositivo afectado (incógnito/recarga forzada, Chrome actualizado, Wi-Fi) y evaluar fallback PNG del sprite si hay incompatibilidad WebP.
